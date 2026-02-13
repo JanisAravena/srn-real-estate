@@ -1,0 +1,8 @@
+services:
+  api:
+    build: .
+    container_name: srn_spaceships_api
+    ports:
+      - "4000:4000"
+    environment:
+      - PORT=4000
